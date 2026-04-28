@@ -1,0 +1,120 @@
+:root {
+    --dark-deep: #0D0D0D;
+    --neon-green-solid: #39FF14;
+    --glass-white: rgba(255, 255, 255, 0.15); /* Cristal más limpio */
+}
+
+body {
+    background-color: var(--dark-deep);
+    background-image: url(https://images.pexels.com/photos/89955/pexels-photo-89955.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glass-card {
+    background: var(--glass-white);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    padding: 25px 30px; /* Reduje un poco el padding superior para subir todo */
+    width: 90%;
+    max-width: 380px; /* Un poquito más estrecha se ve más estilizada */
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    gap: 5px;
+}
+.logo-container {
+    width: 100%;
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;
+    margin-bottom: 25px; /* Control total del espacio inferior */
+    height: auto;
+    min-height: 120px;        /* Definimos una altura fija para que no empuje los inputs */
+    overflow: hidden;    /* Por si el logo tiene dimensiones raras */
+}
+.logo {
+    max-width: 250px; /* Tamaño fijo más pequeño y controlado */
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* Campos de entrada mejorados */
+.input-group {
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.3); /* Fondo oscuro para contraste */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.input-group i {
+    color: white; /* Iconos blancos para que resalten */
+    margin-right: 15px;
+    opacity: 0.8;
+}
+
+.input-field {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+}
+
+.input-field::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Botón estilo Nakeema */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(#7cce6b, #007253,#007253,#007253); /* Verde sólido para legibilidad */
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+.btn-primary:hover {
+    background: #0d9662;
+    transform: translateY(-2px);
+}
+
+/* Links */
+.links {
+    margin-top: 25px;
+    font-size: 14px;
+    color: white;
+}
+
+.links a {
+    color: var(--neon-green-solid);
+    text-decoration: none;
+    font-weight: 600;
+}
